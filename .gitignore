@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging / test cache artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# IDE / OS junk
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+
+# Secrets, private keys & local overrides
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.crt
+*.cer
+.env
+.env.*
+!.env.example
+config.local.json
+secrets.json
+
+# Runtime logs generated locally
+*.log
