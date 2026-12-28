@@ -1,0 +1,9 @@
+{
+  "app_name": "demo_service",
+  "host": "127.0.0.1",
+  "port": 9000,
+  "timeout_sec": 5.0,
+  "max_frame_bytes": 65536,
+  "framing_mode": "length_prefixed",
+  "allowed_types": ["ping", "data", "ack"]
+}
